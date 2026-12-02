@@ -1,5 +1,7 @@
 # DakGhar — Notification Delivery Service
 
+🚀 Live Application: https://dakghar-notification-delivery-service.onrender.com/static/send.html
+
 DakGhar is a notification delivery service that accepts email and SMS messages, stores them in a persistent SQLite queue, processes them through simulated providers, and tracks their delivery status.
 
 The project demonstrates reliable message processing through background workers, retries, provider failover, circuit breakers, authentication, idempotency, and crash recovery.
