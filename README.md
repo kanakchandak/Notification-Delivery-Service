@@ -5,6 +5,7 @@
 Keys for application access:
 
 ADMIN_KEY=-bYcvqvGRh__g-9QkNOLCvgsnfHqb2KCiMEyyZfZBX8
+
 SENDER_KEY=l84M4tCggp7UHbtMD_QKe8B_yvmOXTa6gbpuftioid4
 
 DakGhar is a notification delivery service that accepts email and SMS messages, stores them in a persistent SQLite queue, processes them through simulated providers, and tracks their delivery status.
